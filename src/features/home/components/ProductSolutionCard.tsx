@@ -1,5 +1,6 @@
-import { ArrowRight } from 'lucide-react';
-import Image, { StaticImageData } from 'next/image';
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import Image, { StaticImageData } from "next/image";
 
 type ProductSolutionCardProps = {
   title: string;
@@ -8,8 +9,8 @@ type ProductSolutionCardProps = {
   tags?: string[];
   image?: StaticImageData;
   logo?: StaticImageData;
+  slug: string;
 };
-
 export default function ProductSolutionCard({
   title,
   principal,
@@ -17,29 +18,31 @@ export default function ProductSolutionCard({
   tags = [],
   image,
   logo,
+  slug,
 }: ProductSolutionCardProps) {
   return (
-    <button
-      className="
-        group
-        flex
-        h-full
-        max-h-[380px]
-        flex-col
-        overflow-hidden
-        rounded-3xl
-        border
-        border-slate-200
-        bg-white
-        text-left
-        shadow-sm
-        transition-all
-        duration-300
-        hover:-translate-y-2
-        hover:border-[#0066B3]/20
-        hover:shadow-xl
-      "
-    >
+  <Link
+  href={`/principals/${slug}`}
+  className="
+    group
+    flex
+    h-full
+  
+    flex-col
+    overflow-hidden
+    rounded-3xl
+    border
+    border-slate-200
+    bg-white
+    text-left
+    shadow-sm
+    transition-all
+    duration-300
+    hover:-translate-y-2
+    hover:border-[#0066B3]/20
+    hover:shadow-xl
+  "
+>
       {/* Logo */}
       <div className="px-5 ">
         {/* {logo ? (
@@ -59,7 +62,7 @@ export default function ProductSolutionCard({
       <div
         className="
           flex
-          h-[220px]
+          h-[200px]
           w-full
         
           items-center
@@ -173,6 +176,6 @@ export default function ProductSolutionCard({
           </div>
         </div>
       </div>
-    </button>
+    </Link>
   );
 }

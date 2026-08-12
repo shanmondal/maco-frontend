@@ -1,7 +1,7 @@
 import Container from "@/shared/layout/Container";
-import genieLogo from "@/assets/logos/geneiLogo.png"
+import genieLogo from "@/assets/logos/genie_logo_white.png"
 import AccessSolutionCard from "./AccessSolutionCard";
-
+import npkLogo from "@/assets/logos/npk-hover.svg"
 import genieImage from "@/assets/images/sbu/access/genie.jpg";
 // import newparkImage from "@/assets/images/sbu/access/newpark.jpg";
 
@@ -9,7 +9,7 @@ export default function AccessCoreSolutions() {
   return (
     <section
       id="core-solutions"
-      className="py-20"
+      className="py-20 pt-5 bg-slate-50"
     >
       <Container>
         <div className="mx-auto mb-14 max-w-3xl text-center">
@@ -28,15 +28,7 @@ export default function AccessCoreSolutions() {
         </div>
 
         <div className="grid gap-8 lg:grid-cols-2">
-          {/* <AccessSolutionCard
-            title="Genie"
-            subtitle="Mobile Elevated Work Platforms"
-            description="Complete range of Genie boom lifts, scissor lifts and telehandlers available for rental and sales with nationwide support."
-            image={genieImage}
-            href="/solutions/genie"
-          /> */}
-
-      <AccessSolutionCard
+              <AccessSolutionCard
   logo={genieLogo}
   image={genieImage}
   title="Aerial Work Platforms"
@@ -53,7 +45,28 @@ export default function AccessCoreSolutions() {
     "Pan India Coverage",
     "Trained Operators",
   ]}
-  href="/solutions/genie"
+  href="/principals/genie"
+  overlay="blue"
+/>
+
+      <AccessSolutionCard
+  logo={npkLogo}
+  image={genieImage}
+  title="Heavy-Duty  Composite Mats"
+  subtitle="Rental & Sales"
+  description="Heavy Duty Composite Mats are the ultimate solution for temporary access that helps to provide safe and easy pathways to difficult terrains."
+  features={[
+    "Full Mats",
+    "Half Mats",
+    "Turning Mats",
+   
+  ]}
+  highlights={[
+    "Power utilities projects",
+    "Construction projects",
+    "Oil & Gas Exploration",
+  ]}
+  href="/principals/npki"
   overlay="dark"
 />
         </div>

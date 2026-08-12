@@ -32,6 +32,7 @@ export default function RailwaysProductsSection() {
                                        tags={solution.tags}
                                        image={solution.image}
                                        logo={solution.logo}
+                                         slug={solution.slug}
                                      />
                      
           ))}

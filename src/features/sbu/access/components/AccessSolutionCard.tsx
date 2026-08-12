@@ -32,12 +32,12 @@ export default function AccessSolutionCard({
   return (
     <article className="group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
       {/* Hero */}
-      <div className="relative h-[520px] overflow-hidden">
+      <div className="relative h-[540px] overflow-hidden">
         <Image
           src={image}
           alt={title}
           fill
-          className="object-cover transition duration-700 group-hover:scale-105"
+          className="object-cover transition duration-700 group-hover:scale-105 absolute left-0"
         />
 
         {/* Overlay */}
@@ -52,11 +52,12 @@ export default function AccessSolutionCard({
         {/* Content */}
         <div className="absolute inset-0 flex flex-col p-8 text-white">
           {/* Logo */}
-          <Image
+          <div className=" w-full"> <Image
             src={logo}
             alt={title}
-            className="h-10 w-auto object-contain"
-          />
+            className="h-10 W-40  size-22 object-contain "
+          /></div>
+         
 
           <div className="mt-7">
             <h3 className="text-3xl font-bold">{title}</h3>
@@ -108,7 +109,7 @@ export default function AccessSolutionCard({
             {highlights.map((item) => (
               <div
                 key={item}
-                className="px-4 py-4 text-center text-sm font-medium text-white"
+                className="px-4 py-4 text-center text-sm font-medium text-white "
               >
                 {item}
               </div>

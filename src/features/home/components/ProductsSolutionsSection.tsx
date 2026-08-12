@@ -28,7 +28,7 @@ export default function ProductsSolutionsSection() {
         </div>
 
         {/* Dynamic Heading */}
-        <div className="mx-auto mt-8 max-w-4xl text-center">
+        {/* <div className="mx-auto mt-8 max-w-4xl text-center">
           <motion.h2
             key={activeCategory.id}
             initial={{ opacity: 0, y: 10 }}
@@ -52,7 +52,7 @@ export default function ProductsSolutionsSection() {
             principals, engineered to deliver reliability, performance and
             efficiency across critical industrial applications.
           </motion.p>
-        </div>
+        </div> */}
 
         {/* Tabs */}
         <div className="mt-12 flex justify-center">
@@ -139,6 +139,7 @@ export default function ProductsSolutionsSection() {
                   tags={solution.tags}
                   image={solution.image}
                   logo={solution.logo}
+                  slug={solution.slug}
                 />
               </motion.div>
             ))}
@@ -146,7 +147,7 @@ export default function ProductsSolutionsSection() {
         </AnimatePresence>
 
         {/* CTA */}
-        <div className="mt-14 text-center">
+        {/* <div className="mt-14 text-center">
           <button
             className="
               inline-flex
@@ -168,7 +169,7 @@ export default function ProductsSolutionsSection() {
             View all {activeCategory.name} solutions
             <ArrowRight className="h-4 w-4" />
           </button>
-        </div>
+        </div> */}
       </Container>
     </section>
   );

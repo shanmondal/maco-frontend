@@ -17,8 +17,8 @@ export default function GlobalContact({
   productOptions = [],
 }: GlobalContactProps) {
   return (
-    <section className="">
-      <div className="container mx-auto ">
+    <section className="w-full ">
+      <div className=" w-full ">
         <div className="overflow-hidden  border border-slate-200 bg-white shadow-xl">
           <div className="grid lg:grid-cols-[1.05fr_1fr]">
             {/* Left */}

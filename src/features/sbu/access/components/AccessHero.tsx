@@ -22,9 +22,9 @@ export default function AccessHero() {
 
         <Container className="relative z-10 flex h-full items-center">
           <div className="max-w-2xl text-white">
-            <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] backdrop-blur">
+            {/* <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] backdrop-blur">
               Access Solutions
-            </span>
+            </span> */}
 
             <h1 className="mt-6 text-5xl font-bold leading-tight lg:text-6xl">
               Access Solutions
@@ -38,7 +38,7 @@ export default function AccessHero() {
               infrastructure and energy projects.
             </p>
 
-            <div className="mt-10 flex flex-wrap gap-4">
+            {/* <div className="mt-10 flex flex-wrap gap-4">
               <Link
                 href="/contact"
                className="rounded-xl border border-white/30 bg-white/10 px-7 py-3 font-semibold text-white backdrop-blur transition hover:bg-white/20"
@@ -52,7 +52,7 @@ export default function AccessHero() {
               >
                 Explore Solutions
               </Link>
-            </div>
+            </div> */}
 
             {/* <div className="mt-10 flex items-center gap-2 text-sm text-white/70">
               <Link href="/">Home</Link>
