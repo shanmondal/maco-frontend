@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import {
-  Menu, Search, ChevronDown, ClipboardPen, PhoneCallIcon, MailsIcon,
+  Menu, ChevronDown, ClipboardPen, PhoneCallIcon, MailsIcon,
 } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -9,8 +9,8 @@ import Image from 'next/image';
 import logo from '@/assets/logos/maco_logo.png';
 import { navigation } from '@/data/navigation';
 import MegaMenu from './MegaMenu';
+import NavSearch from './NavSearch';
 import { Button } from '@/shared/ui/button';
-import { Input } from '@/shared/ui/input';
 import { Sheet, SheetContent, SheetTrigger } from '@/shared/ui/sheet';
 import {
   Accordion, AccordionContent, AccordionItem, AccordionTrigger,
@@ -18,6 +18,7 @@ import {
 
 export default function Navbar() {
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
+  const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-slate-200 bg-white">
@@ -62,14 +63,8 @@ export default function Navbar() {
 
         {/* Desktop Right Actions */}
         <div className="hidden lg:flex items-center gap-3 shrink-0 ml-auto">
-          {/* Search */}
-          <div className="relative w-56 xl:w-50">
-            <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <Input
-              placeholder="Search products..."
-              className="h-9 rounded-full border-slate-300 pl-9 pr-4 text-sm focus:border-[#0066B3] focus:ring-[#0066B3]/20"
-            />
-          </div>
+          {/* Controlled Search */}
+          <NavSearch className="w-64 xl:w-64" />
 
           {/* Contact info */}
           <div className="border-l border-slate-200 pl-3 leading-tight shrink-0">
@@ -92,7 +87,7 @@ export default function Navbar() {
 
         {/* Mobile hamburger */}
         <div className="lg:hidden ml-auto">
-          <Sheet>
+          <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="border-slate-200">
                 <Menu />
@@ -104,10 +99,7 @@ export default function Navbar() {
                   <Image src={logo} alt="MACO" className="h-8 w-auto" />
                   <p className="mt-1 text-xs text-slate-500">Building Relationships</p>
                 </div>
-                <div className="relative px-5 pt-4">
-                  <Search className="absolute left-8 top-1/2 h-4 w-4 translate-y-1 text-slate-400" />
-                  <Input placeholder="Search products" className="h-10 rounded-full border-slate-300 pl-10 pr-4 text-sm" />
-                </div>
+                <NavSearch className="px-5 pt-4" onSelectCallback={() => setMobileOpen(false)} />
                 <div className="flex-1 overflow-y-auto px-5 mt-2">
                   <Accordion type="single" collapsible className="w-full">
                     {navigation.map((item) => {
@@ -136,9 +128,14 @@ export default function Navbar() {
                                   </h4>
                                   <div className="space-y-2">
                                     {section.links.map((link) => (
-                                      <button key={link} className="block text-left text-sm text-slate-600 hover:text-[#0066B3]">
-                                        {link}
-                                      </button>
+                                      <Link
+                                        key={link.href}
+                                        href={link.href}
+                                        className="block text-left text-sm text-slate-600 hover:text-[#0066B3]"
+                                        onClick={() => setMobileOpen(false)}
+                                      >
+                                        {link.title}
+                                      </Link>
                                     ))}
                                   </div>
                                 </div>

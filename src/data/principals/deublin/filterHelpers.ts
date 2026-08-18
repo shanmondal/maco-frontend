@@ -77,22 +77,24 @@ export function getFilteredProducts(
 
     // Pressure
 
-if (filters.pressure.length > 0) {
-  const matchesPressure = filters.pressure.some((range) =>
-    isPressureInRange(specification.maxPressure, range)
-  );
+    if (filters.pressure.length > 0) {
+      if (specification.maxPressure === undefined) return false;
+      const matchesPressure = filters.pressure.some((range) =>
+        isPressureInRange(specification.maxPressure!, range)
+      );
 
-  if (!matchesPressure) return false;
-}
+      if (!matchesPressure) return false;
+    }
 
 // Temperature
-if (filters.temperature.length > 0) {
-  const matchesTemperature = filters.temperature.some((value) =>
-    isTemperatureMatch(specification.maxTemperature, value)
-  );
+    if (filters.temperature.length > 0) {
+      if (specification.maxTemperature === undefined) return false;
+      const matchesTemperature = filters.temperature.some((value) =>
+        isTemperatureMatch(specification.maxTemperature!, value)
+      );
 
-  if (!matchesTemperature) return false;
-}
+      if (!matchesTemperature) return false;
+    }
 
 return true;
 

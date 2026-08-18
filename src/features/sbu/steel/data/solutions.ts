@@ -12,12 +12,13 @@ import { greenproject } from "@/data/principals/greenproject";
 import { saldotecnica } from "@/data/principals/saldotecnica";
 import { lTec } from "@/data/principals/ltec";
 import { deublin } from "@/data/principals/deublin";
+import { genie } from "@/data/principals/genie";
 export const steelSolutions: SBU = {
   id: "steel",
   name: "Steel",
   href: "/sbu/steel",
   solutions: [
-    
+     deublin,
 jaure,
 gewes,
 reinosa,
@@ -27,7 +28,8 @@ reinosa,
  greenproject,
  saldotecnica,
  lTec,
- deublin,
+ genie,
+
   
   ],
 };

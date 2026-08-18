@@ -5,7 +5,7 @@ interface PrincipalHeroProps {
     principal: string;
     title: string;
     description: string;
-    logo: StaticImageData;
+    logo?: StaticImageData;
     heroImage?: StaticImageData;
   };
 }
@@ -49,13 +49,15 @@ export default function PrincipalHero({
 
             {/* Title */}
             <h1 className="text-5xl flex gap-2 font-bold leading-tight text-white md:text-6xl">
+              {principal.logo && (
                 <div className=" flex h-20 w-20 items-center justify-center rounded-2xl bg-white  shadow-xl">
-              <Image
-                src={principal.logo}
-                alt={principal.principal}
-                className="h-full w-full object-contain"
-              />
-            </div>
+                  <Image
+                    src={principal.logo}
+                    alt={principal.principal}
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+              )}
               {principal.principal}
             </h1>
 

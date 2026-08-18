@@ -89,7 +89,7 @@ import Link from "next/link";
 type SteelProcessCardProps = {
   product: string;
   principalName: string;
-  principalLogo: StaticImageData;
+  principalLogo?: StaticImageData;
   slug: string;
   applications: string[];
   image?: StaticImageData;
@@ -127,13 +127,15 @@ export default function SteelProcessCard({
           )}
 
           {/* Principal Logo */}
-          <div className="absolute left-4 top-4 flex h-14 items-center">
-            <Image
-              src={principalLogo}
-              alt={principalName}
-              className="max-h-10 w-auto object-contain"
-            />
-          </div>
+          {principalLogo && (
+            <div className="absolute left-4 top-4 flex h-14 items-center">
+              <Image
+                src={principalLogo}
+                alt={principalName}
+                className="max-h-10 w-auto object-contain"
+              />
+            </div>
+          )}
         </div>
 
         {/* Content */}

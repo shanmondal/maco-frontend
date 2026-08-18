@@ -13,20 +13,22 @@ export default function PrincipalProductCard({
   featured = false,
 }: ProductCardProps) {
   return (
-  <div
-  className={`
-    rounded-2xl
-    border
-    border-slate-200
-    bg-white
-    shadow-sm
-    transition-all
-    duration-300
-    hover:-translate-y-1
-    hover:shadow-lg
-    ${featured ? "w-full" : ""}
-  `}
->
+    <div
+      id={product.id}
+      className={`
+        rounded-2xl
+        border
+        border-slate-200
+        bg-white
+        shadow-sm
+        transition-all
+        duration-300
+        scroll-mt-24
+        hover:-translate-y-1
+        hover:shadow-lg
+        ${featured ? "w-full" : ""}
+      `}
+    >
       {/* Header */}
       <div className="border-b border-slate-100 p-5 bg-[#00579A] rounded-t-2xl">
         <div className="flex items-start justify-between gap-4 ">
@@ -41,7 +43,7 @@ export default function PrincipalProductCard({
           </div>
 
           <div className="flex flex-wrap justify-end gap-2">
-            {product.tags.map((tag) => (
+            {product.tags?.map((tag) => (
               <span
                 key={tag}
                 className="rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-[#0066B3]"
@@ -82,24 +84,26 @@ export default function PrincipalProductCard({
             {product.description}
           </p>
 
-          <div className="mt-5">
-            <h4 className="mb-3 font-semibold text-slate-900">
-              Key Features
-            </h4>
+          {product.features && product.features.length > 0 && (
+            <div className="mt-5">
+              <h4 className="mb-3 font-semibold text-slate-900">
+                Key Features
+              </h4>
 
-            <ul className="space-y-2">
-              {product.features.map((feature) => (
-                <li
-                  key={feature}
-                  className="flex items-start gap-2 text-sm text-slate-600"
-                >
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 text-[#0066B3]" />
+              <ul className="space-y-2">
+                {product.features.map((feature) => (
+                  <li
+                    key={feature}
+                    className="flex items-start gap-2 text-sm text-slate-600"
+                  >
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 text-[#0066B3]" />
 
-                  <span>{feature}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+                    <span>{feature}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           <button
             className="

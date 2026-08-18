@@ -29,8 +29,24 @@ import { npki } from './npki';
 import { ikeuchi } from './ikeuchi';
 import { vacuworx } from './vacuworx';
 import { jmg } from './jmg';
+import { mostoil } from './mostoil';
+import { hawk } from './hawk';
+import { oteco } from './oteco';
+import { rimera } from './rimera';
+import { taimweser } from './taimweser';
+import { cleveland } from './cleveland';
+import { conedrive } from './conedrive';
 
-export const principals = [deublin,ansul, wireco, eaton, esco, maestro,minearc,schlatter,daido,eatonElectrical,gardnerdenver,kaneka,kepner,kiene,vrc,miller,odg,gewes,koba,jaure,formosa,reinosa,miebach,greenproject,saldotecnica,lTec,genie,npki,vacuworx,jmg,ikeuchi];
+export const principals = [deublin,ansul, wireco, eaton, esco, maestro,minearc,schlatter,
+  // daido,
+  eatonElectrical,gardnerdenver,
+  kaneka,
+  // kepner,
+  // kiene,
+  vrc,
+  // miller,
+  // odg,
+  gewes,koba,jaure,formosa,reinosa,miebach,greenproject,saldotecnica,lTec,genie,npki,vacuworx,jmg,ikeuchi,mostoil,hawk,oteco,rimera,taimweser,cleveland,conedrive,];
 export const principalMap = new Map(
   principals.map((principal) => [principal.id, principal])
-);
+); 

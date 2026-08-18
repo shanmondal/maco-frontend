@@ -64,13 +64,12 @@ if (slug === "deublin") {
 );
 }
 if (slug === "genie") {
-  console.log("Route media:",media);
- return (
-  <GeniePage
-    principal={principal}
-    media={media}
-  />
-);
+  console.log("Route media:", media);
+  return (
+    <GeniePage
+      principal={principal}
+    />
+  );
 }
   return (
     <main className="bg-[#F8FAFC]">

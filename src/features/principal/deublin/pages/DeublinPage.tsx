@@ -79,7 +79,7 @@ export default function DeublinPage({
 
 <ProductCatalog
     products={principal.products ?? []}
-    media={media}
+    media={media as any}
     filters={filters}
 />
 </div>

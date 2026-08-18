@@ -110,5 +110,7 @@ export const dtSolutions: SBU = {
   name: 'Drives Transmission',
   href: '/sbu/drives-transmission',
 
-  solutions: [deublin, eaton, jaure, gewes, formosa, koba,ikeuchi],
+  solutions: [deublin, 
+    // eaton,
+     jaure, gewes, formosa, koba,ikeuchi],
 };

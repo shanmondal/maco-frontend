@@ -12,13 +12,15 @@ export default function DeublinHero({ principal }: DeublinHeroProps) {
   return (
     <section className="relative h-[400px] overflow-hidden">
       {/* Banner */}
-      <Image
-        src={principal.heroImage}
-        alt={principal.principal}
-        fill
-        priority
-        className="object-cover"
-      />
+      {principal.heroImage && (
+        <Image
+          src={principal.heroImage}
+          alt={principal.principal}
+          fill
+          priority
+          className="object-cover"
+        />
+      )}
 
       {/* Overlay */}
       <div className="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-900/45 to-transparent" />

@@ -17,6 +17,13 @@ import { SBU } from "@/shared/types/sbu";
 import { npki } from '@/data/principals/npki';
 import { gardnerdenver } from '@/data/principals/gardnerdenver';
 import { eaton } from '@/data/principals/eaton';
+import { mostoil } from '@/data/principals/mostoil';
+import { hawk } from '@/data/principals/hawk';
+import { oteco } from '@/data/principals/oteco';
+import { rimera } from '@/data/principals/rimera';
+import { taimweser } from '@/data/principals/taimweser';
+import { cleveland } from '@/data/principals/cleveland';
+import { conedrive } from '@/data/principals/conedrive';
 
 export const oilGasSolutions: SBU = {
   id: "oil-gas",
@@ -24,7 +31,7 @@ export const oilGasSolutions: SBU = {
   href: "/sbu/oilandgas",
 
   solutions: [
-    npki,gardnerdenver,eaton,
+    npki,gardnerdenver,eaton,mostoil,hawk,oteco,rimera,taimweser,cleveland,conedrive,
     // {
     //   id: "npk-composite-mats",
     //   principal: "NPK",

@@ -34,10 +34,11 @@ import { eaton } from '@/data/principals/eaton';
 import { esco } from '@/data/principals/esco';
 import { maestro } from '@/data/principals/maestro';
 import { minearc } from '@/data/principals/minearc';
+
 export const miningSolutions: SBU = {
   id: 'mining',
   name: 'Mining',
   href: '/sbu/mining',
 
-  solutions: [ansul, eaton, wireco, esco, maestro, minearc,],
+  solutions: [ansul, wireco, esco, maestro, minearc,],
 };

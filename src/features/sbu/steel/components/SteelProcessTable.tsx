@@ -1,7 +1,15 @@
 import Image from "next/image";
 import { Package } from "lucide-react";
 
-import { SteelProduct } from "../data/steelProcess";
+export type SteelProduct = {
+  principal: {
+    name: string;
+    logo: any;
+  };
+  product: string;
+  application: string;
+  image?: any;
+};
 
 type SteelProcessTableProps = {
   title: string;

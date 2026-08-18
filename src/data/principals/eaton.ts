@@ -11,7 +11,7 @@ import airflexBrakeImage from '@/assets/images/principles/eaton/airflexBrakeImag
 export const eaton: Solution = {
   id: "eaton-airflex",
   principal: "EATON AIRFLEX",
-  title: "Industrial Clutches & Braking ",
+  title: "Airflex Brakes ",
   description:
     "Heavy-duty clutch and braking solutions engineered for draglines, shovels and other critical mining equipment.",
 

@@ -4,10 +4,10 @@ export interface Product {
   title: string;
   description: string;
   image: StaticImageData;
-  tags: string[];
+  tags?: string[];
 
   // New fields
-  features: string[];
+  features?: string[];
   applications?: string[];
 }
 
@@ -17,8 +17,8 @@ export interface Solution {
   title: string;
   description: string;
   tags: string[];
-  image: StaticImageData;
-  logo: StaticImageData;
+  image?: StaticImageData;
+  logo?: StaticImageData;
   slug: string;
   about?: {
     title: string;
@@ -26,7 +26,7 @@ export interface Solution {
     highlights: string[];
   };
 heroImage?: StaticImageData;
-  products?: Product[];
+  products?: any[];
 }
 // export interface Solution {
 //   id: string;

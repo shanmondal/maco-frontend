@@ -31,14 +31,15 @@ export default function DTProductsSection() {
         <div className="grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
           {category.solutions.map((solution,index) => (
              <ProductSolutionCard
-key={index}
-                            title={solution.title}
-                            principal={solution.principal}
-                            description={solution.description}
-                            tags={solution.tags}
-                            image={solution.image}
-                            logo={solution.logo}
-                          />
+               key={index}
+               title={solution.title}
+               principal={solution.principal}
+               description={solution.description}
+               tags={solution.tags}
+               image={solution.image}
+               logo={solution.logo}
+               slug={solution.slug}
+             />
           ))}
         </div>
       </Container>
