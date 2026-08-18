@@ -1,5 +1,5 @@
 //vrc
-import vrcImg  from "@/assets/images/principles/vrc/vrc.avif"
+import vrcImg  from "@/assets/images/principles/vrc/vrc.png"
 import vrcHero  from "@/assets/images/principles/vrc/vrcHero.png"
 import vrcLogo  from "@/assets/logos/vrcLogo.png"
 import { Solution } from "@/shared/types/sbu"
