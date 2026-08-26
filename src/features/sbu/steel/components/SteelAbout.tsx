@@ -45,7 +45,7 @@ export default function SteelAbout() {
       <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[1.4fr_1fr]">
         {/* Left */}
         <div>
-          <span className=" bg-primary/10  py-2 text-xl font-bold uppercase tracking-[0.18em] text-primary">
+          <span className="   py-2 text-xl font-bold uppercase tracking-[0.18em] text-primary">
             About Steel SBU
           </span>
 

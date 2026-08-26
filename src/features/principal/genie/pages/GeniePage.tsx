@@ -13,6 +13,8 @@ import { getFilteredProducts } from "@/data/principals/genie/filterHelpers";
 import type { GenieFilters } from "@/data/principals/genie/types";
 import GenieSidebarFilters from "../components/GenieSidebarFilters";
 import { useState } from "react";
+import FAQSection from "@/shared/component/FAQSection";
+import { faqs } from "@/data/FAQ/faq-awp";
 type GeniePageProps = {
   principal: Solution;
 };
@@ -126,8 +128,14 @@ filteredProducts = getFilteredProducts(
         products={filteredProducts}
       />
     </div>
+  
   </div>
 </section>
+  {/* FAQ */}
+    <FAQSection
+  title="Frequently Asked Questions About Mobile Elevated Work Platforms"
+  faqs={faqs}
+/>
     </main>
   );
 }

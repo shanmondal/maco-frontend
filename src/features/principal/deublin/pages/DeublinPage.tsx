@@ -13,6 +13,8 @@ import ProductGrid from "../components/ProductGrid";
 import ProductCatalog from "../components/ProductCatalog";
 import SidebarFilters from "../components/SidebarFilters";
 import { isPressureInRange } from "@/data/principals/deublin/filterHelpers";
+import FAQSection from "@/shared/component/FAQSection";
+import { deublinFAQs } from "@/data/FAQ/faq-deublin";
 // import PrincipalAbout from "../../principal/components/PrincipalAbout";
 
 type DeublinPageProps = {
@@ -87,6 +89,11 @@ export default function DeublinPage({
         {/* About */}
         {/* <PrincipalAbout principal={principal} /> */}
       </div>
+      {/* FAQ */}
+            <FAQSection
+  title="Frequently Asked Questions About Deublin Rotary Unions"
+  faqs={deublinFAQs}
+/>
 
       {/* Contact */}
       <GlobalContact
@@ -98,6 +105,7 @@ export default function DeublinPage({
           principal.products?.map((product) => product.model) ?? []
         }
       />
+
     </main>
   );
 }

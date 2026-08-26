@@ -24,17 +24,17 @@ export default function ContactForm({
           <Input placeholder="Full Name*" />
 
           <Input placeholder="Company*" />
-
-          <Input placeholder="Designation" />
+  <Input placeholder="Mobile Number*" />
+          
 
           <Input
             type="email"
             placeholder="Email*"
           />
+<Input placeholder="Location" />
+        
 
-          <Input placeholder="Mobile Number*" />
-
-          <select className="h-12 rounded-xl border border-slate-300 bg-white px-4 text-sm outline-none transition focus:border-primary">
+          {/* <select className="h-12 rounded-xl border border-slate-300 bg-white px-4 text-sm outline-none transition focus:border-primary">
             <option value="">Steel Process Area*</option>
 
             {processOptions.map((item) => (
@@ -45,8 +45,8 @@ export default function ContactForm({
                 {item}
               </option>
             ))}
-          </select>
-
+          </select> */}
+{/* 
           <select className="h-12 rounded-xl border border-slate-300 bg-white px-4 text-sm outline-none transition focus:border-primary">
             <option value="">Product Interest</option>
 
@@ -58,7 +58,7 @@ export default function ContactForm({
                 {item}
               </option>
             ))}
-          </select>
+          </select> */}
 
           <div />
         </div>

@@ -1,6 +1,7 @@
 
 "use client";
 import Container from './Container';
+import Link from 'next/link';
 import {
   // Facebook,
   // Twitter,
@@ -17,30 +18,30 @@ import {
 import logo from '@/assets/logos/maco_logo.png';
 import Image from 'next/image';
 const businessUnits = [
-  { label: 'Steel', href: '/steel' },
-  { label: 'Railway', href: '/flashbutt-welding-rail' },
-  { label: 'Mining', href: '/mining' },
-  { label: 'Oil & Gas', href: '/oilandgas' },
-  { label: 'Drives & Transmission', href: '/dt' },
-  { label: 'Access', href: '/access' },
+  { label: 'Steel', href: '/sbu/steel' },
+  { label: 'Railway', href: '/sbu/railways' },
+  { label: 'Mining', href: '/sbu/mining' },
+  { label: 'Oil & Gas', href: '/sbu/oilandgas' },
+  { label: 'Drives & Transmission', href: '/sbu/drives-transmission' },
+  { label: 'Access', href: '/sbu/access' },
 ];
 
 const jointVentures = [
-  { label: 'Desmet', href: '/jv-desmet' },
-  { label: 'Koppern', href: '/koppern' },
-  { label: 'IMS', href: '/ims' },
-  { label: 'Metalock', href: '/metalock' },
-  { label: 'Sibre', href: '/sibre' },
-  { label: 'Schlatter', href: '/schlatter-maco' },
+  { label: 'Desmet', href: '/joint-ventures/desmet' },
+  { label: 'Koppern', href: '/joint-ventures/koppern' },
+  { label: 'IMS', href: '/joint-ventures/ims' },
+  { label: 'Metalock', href: '/joint-ventures/metalock' },
+  { label: 'Sibre', href: '/joint-ventures/sibre' },
+  { label: 'Schlatter', href: '/joint-ventures/schlatter' },
 ];
 
 const quickLinks = [
-  { label: 'Why Maco', href: '/whymaco' },
-  { label: 'Our Clientele', href: '/clientele' },
+  { label: 'Why Maco', href: '/about' },
+  { label: 'Our Clientele', href: '/about' },
   { label: 'Case Studies', href: '/blog' },
-  { label: 'Grievance Portal', href: '/customer_complaint' },
-  { label: 'CSR', href: '/csr' },
-  { label: 'Gallery', href: '/gallery' },
+  { label: 'Grievance Portal', href: '/about' },
+  { label: 'CSR', href: '/about' },
+  { label: 'Gallery', href: '/about' },
 ];
 
 // const socials = [
@@ -181,13 +182,13 @@ function ContactStrip() {
         </div>
       </div>
 
-      <a
-        href="/contact-us"
+      <Link
+        href="/contact#contact-main"
         className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-orange-500 px-5 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-orange-600 sm:w-auto"
       >
         <PenLine className="h-4 w-4" />
         ENQUIRE NOW
-      </a>
+      </Link>
     </div>
   );
 }
@@ -275,7 +276,7 @@ export default function Footer() {
             </p>
 
             <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-slate-300 sm:text-sm">
-              <a href="/contact-us" className="hover:text-white">
+              <a href="/contact" className="hover:text-white">
                 Contact Us
               </a>
               <span className="text-slate-600">|</span>

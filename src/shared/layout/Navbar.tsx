@@ -79,9 +79,11 @@ export default function Navbar() {
           </div>
 
           {/* CTA */}
-          <Button className="h-9 rounded-full bg-[#0066B3] px-5 text-sm font-semibold text-white shadow hover:bg-[#00579A] shrink-0">
-            Enquire Now
-            <ClipboardPen className="ml-2 h-4 w-4" />
+          <Button asChild className="h-9 rounded-full bg-[#0066B3] px-5 text-sm font-semibold text-white shadow hover:bg-[#00579A] shrink-0">
+            <Link href="/contact#contact-main">
+              Enquire Now
+              <ClipboardPen className="ml-2 h-4 w-4" />
+            </Link>
           </Button>
         </div>
 
@@ -148,8 +150,10 @@ export default function Navbar() {
                   </Accordion>
                 </div>
                 <div className="border-t border-slate-200 p-5">
-                  <Button className="h-10 w-full rounded-full bg-[#0066B3] font-semibold text-white hover:bg-[#00579A]">
-                    Enquire Now <ClipboardPen className="ml-2 h-4 w-4" />
+                  <Button asChild className="h-10 w-full rounded-full bg-[#0066B3] font-semibold text-white hover:bg-[#00579A]">
+                    <Link href="/contact#contact-main" onClick={() => setMobileOpen(false)}>
+                      Enquire Now <ClipboardPen className="ml-2 h-4 w-4" />
+                    </Link>
                   </Button>
                 </div>
               </div>
