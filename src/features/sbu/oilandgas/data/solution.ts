@@ -14,7 +14,7 @@ import smalleyLogo from "@/assets/logos/smalleyLogo.png";
 import schaafLogo from "@/assets/logos/schaafLogo.png";
 
 import { SBU } from "@/shared/types/sbu";
-import { npki } from '@/data/principals/npki';
+import { npk } from '@/data/principals/npk';
 import { gardnerdenver } from '@/data/principals/gardnerdenver';
 import { eaton } from '@/data/principals/eaton';
 import { mostoil } from '@/data/principals/mostoil';
@@ -31,7 +31,7 @@ export const oilGasSolutions: SBU = {
   href: "/sbu/oilandgas",
 
   solutions: [
-    npki,gardnerdenver,eaton,mostoil,hawk,oteco,rimera,taimweser,cleveland,conedrive,
+    npk,gardnerdenver,eaton,mostoil,hawk,oteco,rimera,taimweser,cleveland,conedrive,
     // {
     //   id: "npk-composite-mats",
     //   principal: "NPK",

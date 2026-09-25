@@ -1,17 +1,17 @@
 import { Solution } from "@/shared/types/sbu";
 
 // NPK Images
-import npkHero from "@/assets/images/principles/npki/npkiHero.png";
+import npkHero from "@/assets/images/principles/npk/npkHero.png";
 import npkLogo from "@/assets/logos/npkLogo.png";
 
-import fullMatsImage from "@/assets/images/principles/npki/fullMatsImage.png";
-import turningMatsImage from "@/assets/images/principles/npki/turningMatsImage.png";
-import halfMatsImage from "@/assets/images/principles/npki/halfMatsImage.png";
+import fullMatsImage from "@/assets/images/principles/npk/fullMatsImage.png";
+import turningMatsImage from "@/assets/images/principles/npk/turningMatsImage.png";
+import halfMatsImage from "@/assets/images/principles/npk/halfMatsImage.png";
 
-export const npki: Solution = {
-  id: "npki",
+export const npk: Solution = {
+  id: "npk-hdpe-mats",
 
-  principal: "NPKI",
+  principal: "npk",
 
   title: " Advanced Composite Mat ",
 
@@ -27,7 +27,7 @@ export const npki: Solution = {
   image: fullMatsImage,
   logo: npkLogo,
   heroImage: npkHero,
-  slug: "npki",
+  slug: "npk-hdpe-mats",
 
   about: {
     title: "DURA-BASE® Advanced Composite Mat System",

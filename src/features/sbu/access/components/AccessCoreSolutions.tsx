@@ -66,7 +66,7 @@ export default function AccessCoreSolutions() {
     "Construction projects",
     "Oil & Gas Exploration",
   ]}
-  href="/principals/npki"
+  href="/principals/npk"
   overlay="dark"
 />
         </div>

@@ -658,8 +658,8 @@ export const genieProducts: GenieProduct[] = [
 },
 
 {
-  id: "s-40-xc",
-  slug: "s-40-xc",
+  id: "s-40-xc-other",
+  slug: "s-40-xc-other",
   model: "S-40 XC",
   image: s40XcImage,
 

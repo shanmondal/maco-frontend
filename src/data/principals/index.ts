@@ -25,7 +25,7 @@ import { saldotecnica } from './saldotecnica';
 import { lTec } from './ltec';
 import { deublin } from './deublin';
 import { genie } from './genie';
-import { npki } from './npki';
+import { npk } from './npk';
 import { ikeuchi } from './ikeuchi';
 import { vacuworx } from './vacuworx';
 import { jmg } from './jmg';
@@ -46,7 +46,7 @@ export const principals = [deublin,ansul, wireco, eaton, esco, maestro,minearc,s
   vrc,
   // miller,
   // odg,
-  gewes,koba,jaure,formosa,reinosa,miebach,greenproject,saldotecnica,lTec,genie,npki,vacuworx,jmg,ikeuchi,mostoil,hawk,oteco,rimera,taimweser,cleveland,conedrive,];
+  gewes,koba,jaure,formosa,reinosa,miebach,greenproject,saldotecnica,lTec,genie,npk,vacuworx,jmg,ikeuchi,mostoil,hawk,oteco,rimera,taimweser,cleveland,conedrive,];
 export const principalMap = new Map(
   principals.map((principal) => [principal.id, principal])
 ); 
